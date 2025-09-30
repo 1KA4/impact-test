@@ -1,0 +1,116 @@
+.page {
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+.header {
+  padding: var(--spacing-md) 0;
+}
+
+.headerContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+}
+
+.backButton {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.backButton svg {
+  width: 1rem;
+  height: 1rem;
+  transition: transform 0.2s ease-in-out;
+}
+
+.backButton:hover svg {
+  transform: translateX(-0.25rem);
+}
+
+.titleSection {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.iconContainer {
+  width: 4rem;
+  height: 4rem;
+  background-color: var(--color-primary-100);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    width: 2.5rem;
+    height: 2.5rem;
+    color: var(--color-primary);
+    stroke-width: 1.2;
+  }
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.productCount {
+  color: var(--color-text-secondary);
+  margin: 0;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.description {
+  margin-bottom: 3rem;
+  max-width: 42rem;
+}
+
+.description p {
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.loadingBackButton {
+  width: 8rem;
+  height: 2rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-md);
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.loadingTitle {
+  width: 12rem;
+  height: 2rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.loadingProductCount {
+  width: 8rem;
+  height: 1.25rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+  margin-top: var(--spacing-xs);
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

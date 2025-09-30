@@ -1,0 +1,150 @@
+.cartPage {
+  min-height: 50vh;
+  padding: var(--spacing-xl) 0;
+}
+
+.cartHeader {
+  margin-bottom: var(--spacing-xl);
+}
+
+.loadingTitle {
+  height: 2.5rem;
+  width: 12rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-md);
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.cartLayout {
+  display: grid;
+  gap: var(--spacing-xl);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+  .cartLayout {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.cartItems {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.cartItemSkeleton {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  display: flex;
+  gap: var(--spacing-lg);
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  box-shadow: var(--shadow-sm);
+}
+
+.itemImage {
+  width: 6rem;
+  height: 6rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.itemDetails {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.itemTitle {
+  height: 1.5rem;
+  width: 70%;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+}
+
+.itemPrice {
+  height: 1.25rem;
+  width: 5rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+}
+
+.itemActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  align-items: flex-end;
+}
+
+.quantityControl {
+  height: 2.5rem;
+  width: 8rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-md);
+}
+
+.removeButton {
+  height: 2rem;
+  width: 6rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-md);
+}
+
+.orderSummaryContainer {
+  height: fit-content;
+}
+
+.summaryCard {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  box-shadow: var(--shadow-sm);
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.summaryTitle {
+  height: 1.75rem;
+  width: 8rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.summaryRow {
+  height: 1.25rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.summaryDivider {
+  height: 1px;
+  background-color: var(--color-gray-200);
+  margin: var(--spacing-lg) 0;
+}
+
+.summaryTotal {
+  height: 1.5rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.checkoutButton {
+  height: 3rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-md);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

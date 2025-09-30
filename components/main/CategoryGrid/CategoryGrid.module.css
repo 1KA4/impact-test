@@ -1,0 +1,37 @@
+.categoriesSection {
+  width: 100%;
+}
+
+.gridResponsive {
+  display: grid;
+  gap: var(--spacing-lg);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .gridResponsive {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .gridResponsive {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .gridResponsive {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.errorContainer {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.errorMessage {
+  color: var(--color-text-secondary);
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,77 @@
+/* HeroSection Component Styles */
+.hero {
+  position: relative;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding-top: 5rem;
+    padding-bottom: 5em;
+  }
+}
+
+.content {
+  text-align: center;
+}
+
+.contentContainer {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.iconContainer {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4rem;
+  height: 4rem;
+  background-color: var(--color-primary-100);
+  border-radius: 50%;
+  margin-bottom: var(--spacing-lg);
+}
+
+.iconContainer svg {
+  width: 2rem;
+  height: 2rem;
+  color: var(--color-primary);
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-lg);
+}
+
+@media (min-width: 768px) {
+  .title {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .title {
+    font-size: 3.75rem;
+  }
+}
+
+.titleAccent {
+  color: var(--color-primary);
+}
+
+.description {
+  font-size: 1.125rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-xl);
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .description {
+    font-size: 1.25rem;
+  }
+}

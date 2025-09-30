@@ -1,0 +1,87 @@
+.skeletonGrid {
+  display: grid;
+  gap: var(--spacing-lg);
+  grid-template-columns: 1fr;
+  padding-bottom: var(--spacing-xl);
+}
+
+@media (min-width: 640px) {
+  .skeletonGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .skeletonGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.skeletonCard {
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.skeletonImage {
+  aspect-ratio: 16 / 9;
+  background-color: var(--color-gray-200);
+}
+
+.skeletonContent {
+  padding: var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  flex: 1;
+}
+
+.skeletonTitle {
+  height: 1.25rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+}
+
+.skeletonDescription {
+  height: 1rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+  width: 80%;
+  flex: 1;
+}
+
+.skeletonPriceButtonRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xl);
+  margin-top: auto;
+}
+
+.skeletonPrice {
+  height: 1.25rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-sm);
+  width: 5rem;
+}
+
+.skeletonButton {
+  height: 2.5rem;
+  background-color: var(--color-gray-200);
+  border-radius: var(--radius-md);
+  flex: 1;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

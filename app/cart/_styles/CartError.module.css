@@ -1,0 +1,85 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  padding: var(--spacing-xl);
+}
+
+.iconContainer {
+  display: inline-flex;
+  padding: var(--spacing-lg);
+  border-radius: 50%;
+  background-color: var(--color-red-100);
+  margin-bottom: var(--spacing-lg);
+}
+
+.iconContainer svg {
+  width: 3rem;
+  height: 3rem;
+  color: var(--color-red-600);
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-lg);
+}
+
+.description {
+  font-size: 1rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-xl);
+  max-width: 32rem;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.details {
+  margin-top: var(--spacing-xl);
+  text-align: left;
+  width: 100%;
+  max-width: 42rem;
+  background-color: var(--color-gray-50);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+}
+
+.summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+}
+
+.errorInfo {
+  margin-top: var(--spacing-lg);
+}
+
+.errorSection {
+  margin-bottom: var(--spacing-sm);
+  font-weight: 600;
+}
+
+.errorMessage {
+  padding: var(--spacing-sm);
+  background-color: white;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  overflow: auto;
+  font-family: monospace;
+}
